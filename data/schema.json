@@ -1,0 +1,98 @@
+{
+  "repo": "scp-foundation-collaborative-fiction",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "scpjokes.parquet",
+      "rows": 13750,
+      "bytes": 831077,
+      "columns": [
+        {
+          "column": "code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "image captions",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rating",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "link",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column08",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column09",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column10",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
