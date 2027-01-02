@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **C Ze**; original source: https://www.kaggle.com/datasets/czzzzzzz/joke-scps; original license: **CC BY-SA 3.0**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # SCP Collaborative Web Fiction & Satire Entries Corpus
 
 > Structured archive of collaborative online speculative fiction entries, ratings, and tags — ZSTD Parquet.
